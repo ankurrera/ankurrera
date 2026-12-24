@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&width=650&lines=B.Tech+Computer+Science+Graduate;Flutter+%26+Mobile+Engineer;Full+Stack+Software+Engineer;Building+Offline-First+Ecosystems;TypeScript+%7C+Dart+%7C+Python" alt="Typing SVG" />
 </p>
 
-I am a Computer Science & Engineering graduate (Class of 2026) specializing in high-performance mobile architectures, offline-first sync systems, and edge computer vision. Founder at **Orbit Innovations**, currently building agentic social-media automation at **Otobiz**. I design robust systems that bridge polish on the frontend with reliable, scale-ready backend architectures.
+I am a Computer Science & Engineering graduate (Class of 2026) specializing in high-performance mobile architectures, offline-first sync systems, and edge computer vision. Founder at **Orbit Innovations**. I design robust systems that bridge polish on the frontend with reliable, scale-ready backend architectures.
 
 ---
 
