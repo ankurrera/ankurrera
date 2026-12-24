@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&width=650&lines=B.Tech+Computer+Science+Graduate;Flutter+%26+Mobile+Engineer;Full+Stack+Software+Engineer;Building+Offline-First+Ecosystems;TypeScript+%7C+Dart+%7C+Python" alt="Typing SVG" />
 </p>
 
-I am a Computer Science & Engineering graduate (Class of 2026) specializing in high-performance mobile architectures, offline-first sync systems, and edge computer vision. I design robust systems that bridge polish on the frontend with reliable, scale-ready backend architectures.
+I am a Computer Science & Engineering graduate (Class of 2026) specializing in high-performance mobile architectures, offline-first sync systems, and edge computer vision. Founder at **Orbit Innovations**, currently building agentic social-media automation at **Otobiz**. I design robust systems that bridge polish on the frontend with reliable, scale-ready backend architectures.
 
 ---
 
@@ -33,39 +33,36 @@ I am a Computer Science & Engineering graduate (Class of 2026) specializing in h
   </tr>
 </table>
 
+**Mobile & Full-Stack:** Flutter | Dart | Riverpod | React | Next.js | TypeScript | Node.js | FastAPI | REST APIs
 **Computer Vision & ML:** OpenCV | YOLOv8 (Pose) | ByteTrack | ArcFace
 
 ---
 
 ### 🚀 Featured Projects
 
-#### ♟️ [Solo Leveling](https://github.com/ankurrera/SoloLeveling) — Gamified Life OS (★ 100)
-- Notion-inspired Life OS that turns real-world skills into a live RPG stat system.
-- **Tech Stack:** React 18, Vite, TypeScript, Shadcn UI, TanStack Query, Supabase.
+#### 🎓 [ScholarX](https://play.google.com/store/apps/details?id=com.orbitinnovations.makaut_scholar) — MAKAUT Notes & PYQ App (200+ installs)
+- Android app live on Google Play serving MAKAUT students with Notes, PYQ Bank, Mock Tests, Syllabus, Offline Downloads, and a CGPA Calculator.
+- **Tech Stack:** Flutter, Dart, Supabase, PostgreSQL.
 
 #### 🍛 [Mother's Hut](https://github.com/OrbitInnovations/Mothers-Hut) — Restaurant Operating System
 - Cloud-native restaurant ERP with offline-first local transactional queue sync and batch GPS telemetry.
 - **Tech Stack:** Flutter, Supabase, PostgreSQL 15, Hive, Riverpod, Melos, pg_cron.
 
 #### 🏥 [CareSync](https://github.com/ankurrera/CareSyncMain) — Biometric E-Prescription Platform
-- HIPAA-compliant medical logging app featuring custom facial verification (ArcFace + pgvector) and emergency QR access.
+- Secure medical logging app featuring custom facial verification (ArcFace + pgvector) and emergency QR access.
 - **Tech Stack:** Flutter, Supabase, FastAPI, ArcFace, PostgreSQL (pgvector), Riverpod.
 
 #### 💼 [Portfolio V2](https://ankurz.me) — Showcase & UI Library
 - Showcase app featuring modular UI components (*Ankur UI*) with Upstash Redis token caching and IndexNow SEO crawling.
 - **Tech Stack:** React 19, Next.js 16, Tailwind CSS v4, Framer Motion, Upstash Redis.
 
-#### 📱 [3D Phone Mockup Studio](file:///Users/zen/Documents/GitHub/phone-mocks) — Interactive WebGL Renderer
-- Client-side studio mapping custom screenshots onto a 3D iPhone 14 Pro mesh with high-resolution canvas exporting.
-- **Tech Stack:** React, Next.js, Three.js (React Three Fiber & Drei), Tailwind CSS.
-
 ---
 
 ### 📦 Other Projects & Contributions
 
 - 👁️ **[AuraSense](https://github.com/ankurrera/aurasense)**: Real-time video engagement tracking using YOLOv8-pose, ByteTrack, and FastAPI.
-- 🎓 **[Makaut Scholar](https://github.com/ankurrera/Makaut_Scholar)**: Flutter-based academic companion for MAKAUT students providing syllabus, notes, and study resources.
-- ⚙️ **[AutoParts-Ecommerce](https://github.com/ankurrera/AutoParts-Ecommerce)**: Modern e-commerce platform built with React, TypeScript, and Supabase.
+- ⚙️ **[Job Alerts & AI Automation](https://github.com/ankurrera/Job-Finder)**: Automated job-alert and AI workflow pipeline from public job boards.
+- 🛒 **[AutoParts-Ecommerce](https://github.com/ankurrera/AutoParts-Ecommerce)**: Modern e-commerce platform built with React, TypeScript, and Supabase.
 - 🇮🇳 **[Digital Indian Site](https://github.com/ankurrera/Digital-Indian-Site)**: Responsive React/TS web application integrated with Supabase.
 - ⚡ **[expo-motion-tabs](https://github.com/ankurrera/expo-motion-tabs)**: Smooth animated motion tabs library for Expo Router.
 
